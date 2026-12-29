@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# 密钥与本机配置（不要提交）
+.env
+.env.*
+!.env.example
+deepseekkey.txt
+*apikey*.txt
+
+# 编辑器
+.idea/
+.vscode/
+*.log
