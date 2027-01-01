@@ -7,7 +7,9 @@ authors = [
     { name = 'DESKTOP-Q59LLM1\30494', email = "304940464@qq.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "openai>=3.77.0",
+]
 
 [project.scripts]
 myagent = "myagent:main"
